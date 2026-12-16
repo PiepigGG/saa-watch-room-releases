@@ -4,13 +4,16 @@ Quick start | Windows
 Watch one local video together on two Windows PCs. One person hosts and
 one person joins. Only the host needs the video file.
 
-1. Install on each PC (0.0.19 preview)
-Open https://github.com/PiepigGG/saa-watch-room-releases/releases/tag/v0.0.19
-Under Assets, download Watch-Room-0.0.19-Offline-Setup.exe. The .sha256
+1. Install on each PC (0.0.30)
+Open https://github.com/PiepigGG/saa-watch-room-releases/releases/tag/v0.0.30
+Under Assets, download Watch-Room-0.0.30-Offline-Setup.exe. The .sha256
 file is only for checking the download. Close Watch Room if it is already
 open, run the wizard, then launch Watch Room from the desktop or Start
-menu. This preview is unsigned. Don't bypass a security warning if you
-can't verify the file came from the official release.
+menu. Don't bypass a security warning if you can't verify the file came
+from the official release.
+
+Guest report sharing is not available in 0.0.19. Use 0.0.30 on both the
+host and guest PCs to send or receive guest reports.
 
 2. Choose how to connect
 On the same Wi-Fi: leave “Try direct Internet mode” off on both PCs.
